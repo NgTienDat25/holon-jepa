@@ -1,0 +1,286 @@
+[WAIT_KAGGLE START] targets=['nguyentiendat25505/holon-jepa-v2-k1-pixel-ciob-gamble', 'nguyentiendat25505/holon-jepa-v2-k3-wreath-kv-recall'] sleep=90s max_queued=20.0m wait_all=False
+[POLL #001 @ 2026-12-03 08:26:49 | +0.0m] k1_v2=RUNNING | k3_v2=RUNNING
+[POLL #002 @ 2026-12-03 08:28:22 | +1.5m] k1_v2=RUNNING | k3_v2=RUNNING
+[POLL #003 @ 2026-12-03 08:29:55 | +3.1m] k1_v2=RUNNING | k3_v2=RUNNING
+[POLL #004 @ 2026-12-03 08:31:31 | +4.7m] k1_v2=RUNNING | k3_v2=RUNNING
+[POLL #005 @ 2026-12-03 08:33:03 | +6.2m] k1_v2=RUNNING | k3_v2=RUNNING
+[POLL #006 @ 2026-12-03 08:34:35 | +7.8m] k1_v2=RUNNING | k3_v2=RUNNING
+[POLL #007 @ 2026-12-03 08:36:07 | +9.3m] k1_v2=RUNNING | k3_v2=RUNNING
+[POLL #008 @ 2026-12-03 08:37:42 | +10.9m] k1_v2=COMPLETE | k3_v2=RUNNING
+[WAKEUP: COMPLETE] Completed kernel(s): ['k1_v2']
+[WAIT_KAGGLE START] targets=['nguyentiendat25505/holon-jepa-v2-k1-pixel-ciob-gamble', 'nguyentiendat25505/holon-jepa-v2-k3-wreath-kv-recall'] sleep=90s max_queued=20.0m wait_all=False
+[POLL #001 @ 2026-12-03 08:44:27 | +0.0m] k1_v2=RUNNING | k3_v2=RUNNING
+[POLL #002 @ 2026-12-03 08:46:01 | +1.6m] k1_v2=RUNNING | k3_v2=RUNNING
+[POLL #003 @ 2026-12-03 08:47:33 | +3.1m] k1_v2=RUNNING | k3_v2=RUNNING
+[POLL #004 @ 2026-12-03 08:49:06 | +4.7m] k1_v2=RUNNING | k3_v2=RUNNING
+[POLL #005 @ 2026-12-03 08:50:38 | +6.2m] k1_v2=RUNNING | k3_v2=RUNNING
+[POLL #006 @ 2026-12-03 08:52:11 | +7.7m] k1_v2=RUNNING | k3_v2=RUNNING
+[POLL #007 @ 2026-12-03 08:53:43 | +9.3m] k1_v2=RUNNING | k3_v2=RUNNING
+[POLL #008 @ 2026-12-03 08:55:16 | +10.8m] k1_v2=RUNNING | k3_v2=RUNNING
+[POLL #009 @ 2026-12-03 08:56:49 | +12.4m] k1_v2=COMPLETE | k3_v2=RUNNING
+[WAKEUP: COMPLETE] Completed kernel(s): ['k1_v2']
+[WAIT_KAGGLE START] targets=['nguyentiendat25505/holon-jepa-v2-k3-wreath-kv-recall'] sleep=90s max_queued=20.0m wait_all=False
+[POLL #001 @ 2026-12-03 08:57:59 | +0.0m] k3_v2=RUNNING
+[POLL #002 @ 2026-12-03 08:59:32 | +1.5m] k3_v2=RUNNING
+[POLL #003 @ 2026-12-03 09:01:04 | +3.1m] k3_v2=RUNNING
+[POLL #004 @ 2026-12-03 09:02:36 | +4.6m] k3_v2=RUNNING
+[POLL #005 @ 2026-12-03 09:04:08 | +6.2m] k3_v2=RUNNING
+[POLL #006 @ 2026-12-03 09:05:40 | +7.7m] k3_v2=RUNNING
+[POLL #007 @ 2026-12-03 09:07:12 | +9.2m] k3_v2=RUNNING
+[POLL #008 @ 2026-12-03 09:08:43 | +10.7m] k3_v2=COMPLETE
+[WAKEUP: COMPLETE] Completed kernel(s): ['k3_v2']
+[WAIT_KAGGLE START] targets=['nguyentiendat25505/holon-jepa-v2-k3-wreath-kv-recall'] sleep=90s max_queued=20.0m wait_all=False
+[POLL #001 @ 2026-12-03 09:29:51 | +0.0m] k3_v2=RUNNING
+[POLL #002 @ 2026-12-03 09:31:23 | +1.5m] k3_v2=RUNNING
+[POLL #003 @ 2026-12-03 09:32:55 | +3.1m] k3_v2=RUNNING
+[POLL #004 @ 2026-12-03 09:34:27 | +4.6m] k3_v2=RUNNING
+[POLL #005 @ 2026-12-03 09:35:59 | +6.1m] k3_v2=RUNNING
+[POLL #006 @ 2026-12-03 09:37:32 | +7.7m] k3_v2=RUNNING
+[POLL #007 @ 2026-12-03 09:39:03 | +9.2m] k3_v2=RUNNING
+[POLL #008 @ 2026-12-03 09:40:35 | +10.7m] k3_v2=RUNNING
+[POLL #009 @ 2026-12-03 09:42:08 | +12.3m] k3_v2=RUNNING
+[POLL #010 @ 2026-12-03 09:43:40 | +13.8m] k3_v2=RUNNING
+[POLL #011 @ 2026-12-03 09:45:12 | +15.3m] k3_v2=RUNNING
+[POLL #012 @ 2026-12-03 09:46:44 | +16.9m] k3_v2=RUNNING
+[POLL #013 @ 2026-12-03 09:48:16 | +18.4m] k3_v2=RUNNING
+[POLL #014 @ 2026-12-03 09:49:49 | +20.0m] k3_v2=RUNNING
+[POLL #015 @ 2026-12-03 09:51:21 | +21.5m] k3_v2=RUNNING
+[POLL #016 @ 2026-12-03 09:52:53 | +23.0m] k3_v2=RUNNING
+[POLL #017 @ 2026-12-03 09:54:25 | +24.6m] k3_v2=RUNNING
+[POLL #018 @ 2026-12-03 09:55:57 | +26.1m] k3_v2=RUNNING
+[POLL #019 @ 2026-12-03 09:57:28 | +27.6m] k3_v2=RUNNING
+[POLL #020 @ 2026-12-03 09:59:00 | +29.1m] k3_v2=RUNNING
+[POLL #021 @ 2026-12-03 10:00:32 | +30.7m] k3_v2=RUNNING
+[POLL #022 @ 2026-12-03 10:02:04 | +32.2m] k3_v2=RUNNING
+[POLL #023 @ 2026-12-03 10:03:36 | +33.7m] k3_v2=RUNNING
+[POLL #024 @ 2026-12-03 10:05:08 | +35.3m] k3_v2=RUNNING
+[POLL #025 @ 2026-12-03 10:06:39 | +36.8m] k3_v2=RUNNING
+[POLL #026 @ 2026-12-03 10:08:11 | +38.3m] k3_v2=RUNNING
+[POLL #027 @ 2026-12-03 10:09:43 | +39.9m] k3_v2=RUNNING
+[POLL #028 @ 2026-12-03 10:11:14 | +41.4m] k3_v2=RUNNING
+[POLL #029 @ 2026-12-03 10:12:47 | +42.9m] k3_v2=RUNNING
+[POLL #030 @ 2026-12-03 10:14:19 | +44.5m] k3_v2=RUNNING
+[POLL #031 @ 2026-12-03 10:15:51 | +46.0m] k3_v2=RUNNING
+[POLL #032 @ 2026-12-03 10:17:24 | +47.6m] k3_v2=RUNNING
+[POLL #033 @ 2026-12-03 10:18:56 | +49.1m] k3_v2=COMPLETE
+[WAKEUP: COMPLETE] Completed kernel(s): ['k3_v2']
+[WAIT_KAGGLE START] targets=['nguyentiendat25505/holon-jepa-v2-k3-wreath-kv-recall'] sleep=90s max_queued=20.0m wait_all=False
+[POLL #001 @ 2026-12-03 10:59:42 | +0.0m] k3_v2=RUNNING
+[POLL #002 @ 2026-12-03 11:01:14 | +1.5m] k3_v2=RUNNING
+[POLL #003 @ 2026-12-03 11:02:45 | +3.1m] k3_v2=RUNNING
+[POLL #004 @ 2026-12-03 11:04:17 | +4.6m] k3_v2=RUNNING
+[POLL #005 @ 2026-12-03 11:05:49 | +6.1m] k3_v2=RUNNING
+[POLL #006 @ 2026-12-03 11:07:22 | +7.7m] k3_v2=RUNNING
+[POLL #007 @ 2026-12-03 11:08:55 | +9.2m] k3_v2=RUNNING
+[POLL #008 @ 2026-12-03 11:10:28 | +10.8m] k3_v2=RUNNING
+[POLL #009 @ 2026-12-03 11:12:00 | +12.3m] k3_v2=RUNNING
+[POLL #010 @ 2026-12-03 11:13:32 | +13.8m] k3_v2=RUNNING
+[POLL #011 @ 2026-12-03 11:15:05 | +15.4m] k3_v2=RUNNING
+[POLL #012 @ 2026-12-03 11:16:37 | +16.9m] k3_v2=RUNNING
+[POLL #013 @ 2026-12-03 11:18:09 | +18.5m] k3_v2=RUNNING
+[POLL #014 @ 2026-12-03 11:19:42 | +20.0m] k3_v2=RUNNING
+[POLL #015 @ 2026-12-03 12:11:13 | +71.5m] k3_v2=UNKNOWN
+[POLL #016 @ 2026-12-03 18:17:49 | +438.1m] k3_v2=COMPLETE
+[WAKEUP: COMPLETE] Completed kernel(s): ['k3_v2']
+[WAIT_KAGGLE START] targets=['nguyentiendat25505/holon-jepa-v2-k1-pixel-ciob-gamble', 'nguyentiendat25505/holon-jepa-v2-k3-wreath-kv-recall'] sleep=90s max_queued=20.0m wait_all=False
+[POLL #001 @ 2026-12-03 18:37:30 | +0.0m] k1_v2=RUNNING | k3_v2=RUNNING
+[POLL #002 @ 2026-12-03 18:39:02 | +1.5m] k1_v2=RUNNING | k3_v2=RUNNING
+[POLL #003 @ 2026-12-03 18:40:34 | +3.1m] k1_v2=RUNNING | k3_v2=RUNNING
+[POLL #004 @ 2026-12-03 18:42:07 | +4.6m] k1_v2=RUNNING | k3_v2=RUNNING
+[POLL #005 @ 2026-12-03 18:43:39 | +6.1m] k1_v2=RUNNING | k3_v2=RUNNING
+[POLL #006 @ 2026-12-03 18:45:11 | +7.7m] k1_v2=RUNNING | k3_v2=RUNNING
+[POLL #007 @ 2026-12-03 18:46:44 | +9.2m] k1_v2=RUNNING | k3_v2=RUNNING
+[POLL #008 @ 2026-12-03 18:48:17 | +10.8m] k1_v2=COMPLETE | k3_v2=RUNNING
+[WAKEUP: COMPLETE] Completed kernel(s): ['k1_v2']
+[WAIT_KAGGLE START] targets=['nguyentiendat25505/holon-jepa-v2-k2-platonic-morphism-align', 'nguyentiendat25505/holon-jepa-v2-k3-wreath-kv-recall'] sleep=90s max_queued=20.0m wait_all=False
+[POLL #001 @ 2026-12-03 18:49:44 | +0.0m] k2_v2=QUEUED(0.0m) | k3_v2=RUNNING
+[POLL #002 @ 2026-12-03 18:51:16 | +1.5m] k2_v2=QUEUED(1.5m) | k3_v2=RUNNING
+[POLL #003 @ 2026-12-03 18:52:49 | +3.1m] k2_v2=QUEUED(3.1m) | k3_v2=RUNNING
+[POLL #004 @ 2026-12-03 18:54:21 | +4.6m] k2_v2=QUEUED(4.6m) | k3_v2=RUNNING
+[POLL #005 @ 2026-12-03 18:55:53 | +6.2m] k2_v2=QUEUED(6.2m) | k3_v2=RUNNING
+[POLL #006 @ 2026-12-03 18:57:25 | +7.7m] k2_v2=QUEUED(7.7m) | k3_v2=RUNNING
+[POLL #007 @ 2026-12-03 18:58:59 | +9.3m] k2_v2=QUEUED(9.3m) | k3_v2=RUNNING
+[POLL #008 @ 2026-12-03 19:00:31 | +10.8m] k2_v2=QUEUED(10.8m) | k3_v2=RUNNING
+[POLL #009 @ 2026-12-03 19:02:03 | +12.3m] k2_v2=QUEUED(12.3m) | k3_v2=RUNNING
+[POLL #010 @ 2026-12-03 19:03:36 | +13.9m] k2_v2=QUEUED(13.9m) | k3_v2=RUNNING
+[POLL #011 @ 2026-12-03 19:05:09 | +15.4m] k2_v2=QUEUED(15.4m) | k3_v2=RUNNING
+[POLL #012 @ 2026-12-03 19:06:41 | +17.0m] k2_v2=QUEUED(17.0m) | k3_v2=RUNNING
+[POLL #013 @ 2026-12-03 19:08:14 | +18.5m] k2_v2=QUEUED(18.5m) | k3_v2=RUNNING
+[POLL #014 @ 2026-12-03 19:09:47 | +20.1m] k2_v2=QUEUED(20.1m) | k3_v2=RUNNING
+[WAKEUP: QUEUED_TIMEOUT] Kernel(s) exceeded 20.0m in QUEUED: [('k2_v2', 'nguyentiendat25505/holon-jepa-v2-k2-platonic-morphism-align', 20.05631762345632)]
+[WAIT_KAGGLE START] targets=['nguyentiendat25505/holon-jepa-v2-k1-pixel-ciob-gamble', 'nguyentiendat25505/holon-jepa-v2-k3-wreath-kv-recall'] sleep=90s max_queued=20.0m wait_all=False
+[POLL #001 @ 2026-12-03 19:11:27 | +0.0m] phase2_suite=QUEUED(0.0m) | k3_v2=RUNNING
+[POLL #002 @ 2026-12-03 19:13:00 | +1.6m] phase2_suite=QUEUED(1.6m) | k3_v2=RUNNING
+[POLL #003 @ 2026-12-03 19:14:33 | +3.1m] phase2_suite=QUEUED(3.1m) | k3_v2=RUNNING
+[POLL #004 @ 2026-12-03 19:16:05 | +4.6m] phase2_suite=QUEUED(4.6m) | k3_v2=RUNNING
+[POLL #005 @ 2026-12-03 19:17:37 | +6.2m] phase2_suite=QUEUED(6.2m) | k3_v2=RUNNING
+[POLL #006 @ 2026-12-03 19:19:10 | +7.7m] phase2_suite=QUEUED(7.7m) | k3_v2=RUNNING
+[POLL #007 @ 2026-12-03 19:20:42 | +9.2m] phase2_suite=QUEUED(9.2m) | k3_v2=RUNNING
+[POLL #008 @ 2026-12-03 19:22:15 | +10.8m] phase2_suite=QUEUED(10.8m) | k3_v2=RUNNING
+[POLL #009 @ 2026-12-03 19:23:48 | +12.3m] phase2_suite=QUEUED(12.3m) | k3_v2=RUNNING
+[POLL #010 @ 2026-12-03 19:25:21 | +13.9m] phase2_suite=QUEUED(13.9m) | k3_v2=RUNNING
+[POLL #011 @ 2026-12-03 19:26:54 | +15.4m] phase2_suite=QUEUED(15.4m) | k3_v2=COMPLETE
+[WAKEUP: COMPLETE] Completed kernel(s): ['k3_v2']
+[WAIT_KAGGLE START] targets=['nguyentiendat25505/holon-jepa-v2-k1-pixel-ciob-gamble'] sleep=90s max_queued=15.0m wait_all=False
+[POLL #001 @ 2026-12-03 19:29:24 | +0.0m] phase2_suite=QUEUED(0.0m)
+[POLL #002 @ 2026-12-03 19:30:57 | +1.5m] phase2_suite=QUEUED(1.5m)
+[POLL #003 @ 2026-12-03 19:32:29 | +3.1m] phase2_suite=QUEUED(3.1m)
+[POLL #004 @ 2026-12-03 19:34:01 | +4.6m] phase2_suite=QUEUED(4.6m)
+[POLL #005 @ 2026-12-03 19:35:35 | +6.2m] phase2_suite=QUEUED(6.2m)
+[POLL #006 @ 2026-12-03 19:37:07 | +7.7m] phase2_suite=QUEUED(7.7m)
+[POLL #007 @ 2026-12-03 19:38:40 | +9.3m] phase2_suite=QUEUED(9.3m)
+[POLL #008 @ 2026-12-03 19:40:13 | +10.8m] phase2_suite=QUEUED(10.8m)
+[POLL #009 @ 2026-12-03 19:41:45 | +12.3m] phase2_suite=QUEUED(12.3m)
+[POLL #010 @ 2026-12-03 19:43:17 | +13.9m] phase2_suite=QUEUED(13.9m)
+[POLL #011 @ 2026-12-03 19:44:52 | +15.5m] phase2_suite=QUEUED(15.5m)
+[WAKEUP: QUEUED_TIMEOUT] Kernel(s) exceeded 15.0m in QUEUED: [('phase2_suite', 'nguyentiendat25505/holon-jepa-v2-k1-pixel-ciob-gamble', 15.457008481025696)]
+[WAIT_KAGGLE START] targets=['nguyentiendat25505/holon-jepa-v2-k1-pixel-ciob-gamble'] sleep=90s max_queued=20.0m wait_all=False
+[POLL #001 @ 2026-12-03 19:46:16 | +0.0m] phase2_suite=QUEUED(0.0m)
+[POLL #002 @ 2026-12-03 19:47:49 | +1.5m] phase2_suite=QUEUED(1.5m)
+[POLL #003 @ 2026-12-03 19:49:23 | +3.1m] phase2_suite=QUEUED(3.1m)
+[POLL #004 @ 2026-12-03 19:50:57 | +4.7m] phase2_suite=QUEUED(4.7m)
+[POLL #005 @ 2026-12-03 19:52:31 | +6.2m] phase2_suite=QUEUED(6.2m)
+[POLL #006 @ 2026-12-03 19:54:05 | +7.8m] phase2_suite=QUEUED(7.8m)
+[POLL #007 @ 2026-12-03 19:55:40 | +9.4m] phase2_suite=QUEUED(9.4m)
+[POLL #008 @ 2026-12-03 19:57:16 | +11.0m] phase2_suite=QUEUED(11.0m)
+[POLL #009 @ 2026-12-03 19:58:51 | +12.6m] phase2_suite=QUEUED(12.6m)
+[POLL #010 @ 2026-12-03 20:00:26 | +14.2m] phase2_suite=QUEUED(14.2m)
+[POLL #011 @ 2026-12-03 20:02:00 | +15.7m] phase2_suite=QUEUED(15.7m)
+[POLL #012 @ 2026-12-03 20:03:33 | +17.3m] phase2_suite=QUEUED(17.3m)
+[POLL #013 @ 2026-12-03 20:05:08 | +18.9m] phase2_suite=QUEUED(18.9m)
+[POLL #014 @ 2026-12-03 20:06:43 | +20.4m] phase2_suite=QUEUED(20.4m)
+[WAKEUP: QUEUED_TIMEOUT] Kernel(s) exceeded 20.0m in QUEUED: [('phase2_suite', 'nguyentiendat25505/holon-jepa-v2-k1-pixel-ciob-gamble', 20.44747352997462)]
+[WAIT_KAGGLE START] targets=['nguyentiendat25505/holon-jepa-v2-k3-wreath-kv-recall'] sleep=90s max_queued=20.0m wait_all=False
+[POLL #001 @ 2026-12-03 20:11:28 | +0.0m] phase2_suite_s2=RUNNING
+[POLL #002 @ 2026-12-03 20:13:02 | +1.6m] phase2_suite_s2=RUNNING
+[POLL #003 @ 2026-12-03 20:14:37 | +3.1m] phase2_suite_s2=RUNNING
+[POLL #004 @ 2026-12-03 20:16:11 | +4.7m] phase2_suite_s2=RUNNING
+[POLL #005 @ 2026-12-03 20:17:47 | +6.3m] phase2_suite_s2=RUNNING
+[POLL #006 @ 2026-12-03 20:19:19 | +7.9m] phase2_suite_s2=RUNNING
+[POLL #007 @ 2026-12-03 20:20:51 | +9.4m] phase2_suite_s2=RUNNING
+[POLL #008 @ 2026-12-03 20:22:23 | +10.9m] phase2_suite_s2=RUNNING
+[POLL #009 @ 2026-12-03 20:23:55 | +12.5m] phase2_suite_s2=RUNNING
+[POLL #010 @ 2026-12-03 20:25:28 | +14.0m] phase2_suite_s2=RUNNING
+[POLL #011 @ 2026-12-03 20:27:01 | +15.6m] phase2_suite_s2=RUNNING
+[POLL #012 @ 2026-12-03 20:28:33 | +17.1m] phase2_suite_s2=RUNNING
+[POLL #013 @ 2026-12-03 20:30:05 | +18.6m] phase2_suite_s2=RUNNING
+[POLL #014 @ 2026-12-03 20:31:37 | +20.2m] phase2_suite_s2=COMPLETE
+[WAKEUP: COMPLETE] Completed kernel(s): ['phase2_suite_s2']
+[WAIT_KAGGLE START] targets=['nguyentiendat25505/holon-jepa-v2-k3-wreath-kv-recall'] sleep=90s max_queued=20.0m wait_all=False
+[POLL #001 @ 2026-12-03 20:33:07 | +0.0m] k3_v2=RUNNING
+[POLL #002 @ 2026-12-03 20:34:40 | +1.5m] k3_v2=RUNNING
+[POLL #003 @ 2026-12-03 20:36:11 | +3.1m] k3_v2=RUNNING
+[POLL #004 @ 2026-12-03 20:37:44 | +4.6m] k3_v2=RUNNING
+[POLL #005 @ 2026-12-03 20:39:16 | +6.1m] k3_v2=RUNNING
+[POLL #006 @ 2026-12-03 20:40:48 | +7.7m] k3_v2=RUNNING
+[POLL #007 @ 2026-12-03 20:42:22 | +9.2m] k3_v2=RUNNING
+[POLL #008 @ 2026-12-03 20:43:54 | +10.8m] k3_v2=RUNNING
+[POLL #009 @ 2026-12-03 20:45:27 | +12.3m] k3_v2=RUNNING
+[POLL #010 @ 2026-12-03 20:47:01 | +13.9m] k3_v2=RUNNING
+[POLL #011 @ 2026-12-03 20:48:35 | +15.5m] k3_v2=RUNNING
+[POLL #012 @ 2026-12-03 20:50:09 | +17.0m] k3_v2=RUNNING
+[POLL #013 @ 2026-12-03 20:51:43 | +18.6m] k3_v2=RUNNING
+[POLL #014 @ 2026-12-03 20:53:17 | +20.2m] k3_v2=RUNNING
+[POLL #015 @ 2026-12-03 20:54:51 | +21.7m] k3_v2=RUNNING
+[POLL #016 @ 2026-12-03 20:56:24 | +23.3m] k3_v2=RUNNING
+[POLL #017 @ 2026-12-03 20:57:57 | +24.8m] k3_v2=RUNNING
+[POLL #018 @ 2026-12-03 20:59:30 | +26.4m] k3_v2=RUNNING
+[POLL #019 @ 2026-12-03 21:01:05 | +28.0m] k3_v2=RUNNING
+[POLL #020 @ 2026-12-03 21:02:39 | +29.5m] k3_v2=RUNNING
+[POLL #021 @ 2026-12-03 21:04:13 | +31.1m] k3_v2=RUNNING
+[POLL #022 @ 2026-12-03 21:05:47 | +32.7m] k3_v2=RUNNING
+[POLL #023 @ 2026-12-03 21:07:20 | +34.2m] k3_v2=RUNNING
+[POLL #024 @ 2026-12-03 21:08:54 | +35.8m] k3_v2=RUNNING
+[POLL #025 @ 2026-12-03 21:10:27 | +37.3m] k3_v2=RUNNING
+[POLL #026 @ 2026-12-03 21:12:01 | +38.9m] k3_v2=RUNNING
+[POLL #027 @ 2026-12-03 21:13:34 | +40.4m] k3_v2=RUNNING
+[POLL #028 @ 2026-12-03 21:15:05 | +42.0m] k3_v2=RUNNING
+[POLL #029 @ 2026-12-03 21:16:39 | +43.5m] k3_v2=COMPLETE
+[WAKEUP: COMPLETE] Completed kernel(s): ['k3_v2']
+[WAIT_KAGGLE START] targets=['nguyentiendat25505/holon-jepa-v2-k3-wreath-kv-recall'] sleep=90s max_queued=20.0m wait_all=False
+[POLL #001 @ 2026-12-03 21:18:18 | +0.0m] k4_k5_v1=RUNNING
+[POLL #002 @ 2026-12-03 21:19:51 | +1.5m] k4_k5_v1=RUNNING
+[POLL #003 @ 2026-12-03 21:21:24 | +3.1m] k4_k5_v1=RUNNING
+[POLL #004 @ 2026-12-03 21:22:57 | +4.6m] k4_k5_v1=RUNNING
+[POLL #005 @ 2026-12-03 21:24:31 | +6.2m] k4_k5_v1=RUNNING
+[POLL #006 @ 2026-12-03 21:26:04 | +7.8m] k4_k5_v1=COMPLETE
+[WAKEUP: COMPLETE] Completed kernel(s): ['k4_k5_v1']
+[WAIT_KAGGLE START] targets=['nguyentiendat25505/holon-jepa-v2-k3-wreath-kv-recall'] sleep=90s max_queued=20.0m wait_all=False
+[POLL #001 @ 2026-12-03 21:27:54 | +0.0m] k3_v2=QUEUED(0.0m)
+[POLL #002 @ 2026-12-03 21:29:26 | +1.5m] k3_v2=QUEUED(1.5m)
+[POLL #003 @ 2026-12-03 21:31:00 | +3.1m] k3_v2=QUEUED(3.1m)
+[POLL #004 @ 2026-12-03 21:32:33 | +4.6m] k3_v2=QUEUED(4.6m)
+[POLL #005 @ 2026-12-03 21:34:07 | +6.2m] k3_v2=QUEUED(6.2m)
+[POLL #006 @ 2026-12-03 21:35:41 | +7.8m] k3_v2=QUEUED(7.8m)
+[POLL #007 @ 2026-12-03 21:37:13 | +9.3m] k3_v2=QUEUED(9.3m)
+[POLL #008 @ 2026-12-03 21:38:47 | +10.9m] k3_v2=QUEUED(10.9m)
+[POLL #009 @ 2026-12-03 21:40:21 | +12.5m] k3_v2=QUEUED(12.5m)
+[POLL #010 @ 2026-12-03 21:41:55 | +14.0m] k3_v2=QUEUED(14.0m)
+[POLL #011 @ 2026-12-03 21:43:29 | +15.6m] k3_v2=QUEUED(15.6m)
+[WAIT_KAGGLE START] targets=['nguyentiendat25505/holon-jepa-v2-k3-wreath-kv-recall'] sleep=90s max_queued=5.0m wait_all=False
+[POLL #001 @ 2026-12-03 21:46:55 | +0.0m] k3_v2=QUEUED(0.0m)
+[POLL #002 @ 2026-12-03 21:48:29 | +1.6m] k3_v2=QUEUED(1.6m)
+[POLL #003 @ 2026-12-03 21:50:04 | +3.1m] k3_v2=QUEUED(3.1m)
+[POLL #004 @ 2026-12-03 21:51:38 | +4.7m] k3_v2=QUEUED(4.7m)
+[POLL #005 @ 2026-12-03 21:53:11 | +6.3m] k3_v2=QUEUED(6.3m)
+[WAKEUP: QUEUED_TIMEOUT] Kernel(s) exceeded 5.0m in QUEUED: [('k3_v2', 'nguyentiendat25505/holon-jepa-v2-k3-wreath-kv-recall', 6.257922073205312)]
+[WAIT_KAGGLE START] targets=['nguyentiendat25505/holon-jepa-v2-k4-k3-final'] sleep=90s max_queued=20.0m wait_all=False
+[POLL #001 @ 2026-12-03 21:54:30 | +0.0m] k4_k3_final=RUNNING
+[POLL #002 @ 2026-12-03 21:56:02 | +1.5m] k4_k3_final=RUNNING
+[POLL #003 @ 2026-12-03 21:57:34 | +3.1m] k4_k3_final=RUNNING
+[POLL #004 @ 2026-12-03 21:59:07 | +4.6m] k4_k3_final=RUNNING
+[POLL #005 @ 2026-12-03 22:00:39 | +6.2m] k4_k3_final=RUNNING
+[POLL #006 @ 2026-12-03 22:02:11 | +7.7m] k4_k3_final=RUNNING
+[POLL #007 @ 2026-12-03 22:03:45 | +9.2m] k4_k3_final=RUNNING
+[POLL #008 @ 2026-12-03 22:05:16 | +10.8m] k4_k3_final=RUNNING
+[POLL #009 @ 2026-12-03 22:06:49 | +12.3m] k4_k3_final=RUNNING
+[POLL #010 @ 2026-12-03 22:08:21 | +13.9m] k4_k3_final=RUNNING
+[POLL #011 @ 2026-12-03 22:09:54 | +15.4m] k4_k3_final=RUNNING
+[POLL #012 @ 2026-12-03 22:11:27 | +17.0m] k4_k3_final=RUNNING
+[POLL #013 @ 2026-12-03 22:13:00 | +18.5m] k4_k3_final=RUNNING
+[POLL #014 @ 2026-12-03 22:14:33 | +20.1m] k4_k3_final=RUNNING
+[POLL #015 @ 2026-12-03 22:16:05 | +21.6m] k4_k3_final=RUNNING
+[POLL #016 @ 2026-12-03 22:17:37 | +23.1m] k4_k3_final=RUNNING
+[POLL #017 @ 2026-12-03 22:19:09 | +24.7m] k4_k3_final=RUNNING
+[POLL #018 @ 2026-12-03 22:20:41 | +26.2m] k4_k3_final=RUNNING
+[POLL #019 @ 2026-12-03 22:22:14 | +27.7m] k4_k3_final=RUNNING
+[POLL #020 @ 2026-12-03 22:23:46 | +29.3m] k4_k3_final=RUNNING
+[POLL #021 @ 2026-12-03 22:25:19 | +30.8m] k4_k3_final=RUNNING
+[POLL #022 @ 2026-12-03 22:26:51 | +32.4m] k4_k3_final=RUNNING
+[POLL #023 @ 2026-12-03 22:28:25 | +33.9m] k4_k3_final=RUNNING
+[POLL #024 @ 2026-12-03 22:29:57 | +35.5m] k4_k3_final=RUNNING
+[POLL #025 @ 2026-12-03 22:31:30 | +37.0m] k4_k3_final=RUNNING
+[POLL #026 @ 2026-12-03 22:33:04 | +38.6m] k4_k3_final=RUNNING
+[POLL #027 @ 2026-12-03 22:34:38 | +40.1m] k4_k3_final=RUNNING
+[POLL #028 @ 2026-12-03 22:36:15 | +41.8m] k4_k3_final=RUNNING
+[POLL #029 @ 2026-12-03 22:37:50 | +43.3m] k4_k3_final=RUNNING
+[POLL #030 @ 2026-12-03 22:39:25 | +44.9m] k4_k3_final=RUNNING
+[POLL #031 @ 2026-12-03 22:41:00 | +46.5m] k4_k3_final=RUNNING
+[POLL #032 @ 2026-12-03 22:42:36 | +48.1m] k4_k3_final=RUNNING
+[POLL #033 @ 2026-12-03 22:44:12 | +49.7m] k4_k3_final=RUNNING
+[POLL #034 @ 2026-12-03 22:45:46 | +51.3m] k4_k3_final=COMPLETE
+[WAKEUP: COMPLETE] Completed kernel(s): ['k4_k3_final']
+[WAIT_KAGGLE START] targets=['nguyentiendat25505/holon-jepa-v2-k4-k3-final'] sleep=90s max_queued=20.0m wait_all=False
+[POLL #001 @ 2026-12-03 23:52:09 | +0.0m] k4_v2_final=QUEUED(0.0m)
+[POLL #002 @ 2026-12-03 23:53:43 | +1.6m] k4_v2_final=QUEUED(1.6m)
+[POLL #003 @ 2026-12-03 23:55:19 | +3.2m] k4_v2_final=QUEUED(3.2m)
+[POLL #004 @ 2026-12-03 23:56:54 | +4.7m] k4_v2_final=QUEUED(4.7m)
+[POLL #005 @ 2026-12-03 23:58:28 | +6.3m] k4_v2_final=QUEUED(6.3m)
+[POLL #006 @ 2026-12-04 00:00:02 | +7.9m] k4_v2_final=QUEUED(7.9m)
+[POLL #007 @ 2026-12-04 00:01:34 | +9.4m] k4_v2_final=QUEUED(9.4m)
+[POLL #008 @ 2026-12-04 00:03:06 | +10.9m] k4_v2_final=QUEUED(10.9m)
+[POLL #009 @ 2026-12-04 00:04:39 | +12.5m] k4_v2_final=QUEUED(12.5m)
+[POLL #010 @ 2026-12-04 00:06:11 | +14.0m] k4_v2_final=QUEUED(14.0m)
+[POLL #011 @ 2026-12-04 00:07:44 | +15.6m] k4_v2_final=QUEUED(15.6m)
+[POLL #012 @ 2026-12-04 00:09:16 | +17.1m] k4_v2_final=QUEUED(17.1m)
+[POLL #013 @ 2026-12-04 00:10:50 | +18.7m] k4_v2_final=QUEUED(18.7m)
+[POLL #014 @ 2026-12-04 00:12:22 | +20.2m] k4_v2_final=QUEUED(20.2m)
+[WAKEUP: QUEUED_TIMEOUT] Kernel(s) exceeded 20.0m in QUEUED: [('k4_v2_final', 'nguyentiendat25505/holon-jepa-v2-k4-k3-final', 20.216766512393953)]
+[WAIT_KAGGLE START] targets=['nguyentiendat25505/holon-jepa-v2-k4-zero-quant'] sleep=90s max_queued=20.0m wait_all=False
+[POLL #001 @ 2026-12-04 00:14:17 | +0.0m] k4_v2_final=RUNNING
+[POLL #002 @ 2026-12-04 00:15:50 | +1.5m] k4_v2_final=RUNNING
+[POLL #003 @ 2026-12-04 00:17:22 | +3.1m] k4_v2_final=RUNNING
+[POLL #004 @ 2026-12-04 00:18:55 | +4.6m] k4_v2_final=RUNNING
+[POLL #005 @ 2026-12-04 00:20:27 | +6.2m] k4_v2_final=RUNNING
+[POLL #006 @ 2026-12-04 00:21:59 | +7.7m] k4_v2_final=COMPLETE
+[WAKEUP: COMPLETE] Completed kernel(s): ['k4_v2_final']

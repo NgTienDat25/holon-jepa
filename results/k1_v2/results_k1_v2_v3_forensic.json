@@ -1,0 +1,268 @@
+{
+  "experiment": "K1-v2",
+  "pivot_version": "v3_bayes_calibrator",
+  "device": "cuda",
+  "sanity": false,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "elapsed_minutes": 10.736882372697194,
+  "per_seed": [
+    {
+      "MSE_LeJEPA_HIQL": {
+        "r2_state": 0.9072095104320109,
+        "r2_noisy_tv": -0.00014018483118238834,
+        "optimal_action_rate": 0.5349999666213989,
+        "safe_non_gamble_rate": 0.5349999666213989,
+        "gamble_trap_rate": 0.35999998450279236,
+        "internal_gamble_op_rate": 0.35999998450279236,
+        "closed_loop_goal_rate": 0.7149999737739563,
+        "pit_fall_rate": 0.28999999165534973
+      },
+      "CG_JEPA_FSQ_IDM": {
+        "r2_state": 0.637832711161342,
+        "r2_noisy_tv": 0.09035349705700413,
+        "optimal_action_rate": 0.42499998211860657,
+        "safe_non_gamble_rate": 0.4699999988079071,
+        "gamble_trap_rate": 0.4599999785423279,
+        "internal_gamble_op_rate": 0.0,
+        "closed_loop_goal_rate": 0.22999998927116394,
+        "pit_fall_rate": 0.7699999809265137
+      },
+      "Hindsight_O8_OrbitProbe": {
+        "r2_state": 0.13193954813578046,
+        "r2_noisy_tv": 0.08507226502757614,
+        "optimal_action_rate": 0.0,
+        "safe_non_gamble_rate": 0.0,
+        "gamble_trap_rate": 1.0,
+        "internal_gamble_op_rate": 1.0,
+        "closed_loop_goal_rate": 0.0,
+        "pit_fall_rate": 1.0
+      },
+      "HOLON_v1_UnimodalCIOB": {
+        "r2_state": 0.8969340557007381,
+        "r2_noisy_tv": -0.00026093523393688756,
+        "optimal_action_rate": 0.9649999737739563,
+        "safe_non_gamble_rate": 0.9699999690055847,
+        "gamble_trap_rate": 0.009999999776482582,
+        "internal_gamble_op_rate": 0.99,
+        "closed_loop_goal_rate": 0.9300000071525574,
+        "pit_fall_rate": 0.03999999910593033
+      },
+      "HOLON_JEPA_v2": {
+        "r2_state": 0.9861554242038538,
+        "r2_noisy_tv": -0.0011006476703221413,
+        "optimal_action_rate": 0.7799999713897705,
+        "safe_non_gamble_rate": 0.7799999713897705,
+        "gamble_trap_rate": 0.07000000029802322,
+        "internal_gamble_op_rate": 0.07000000029802322,
+        "closed_loop_goal_rate": 0.949999988079071,
+        "pit_fall_rate": 0.04999999701976776
+      }
+    },
+    {
+      "MSE_LeJEPA_HIQL": {
+        "r2_state": 0.9518154811469971,
+        "r2_noisy_tv": -0.0005093856076889836,
+        "optimal_action_rate": 0.9099999666213989,
+        "safe_non_gamble_rate": 0.9099999666213989,
+        "gamble_trap_rate": 0.03999999910593033,
+        "internal_gamble_op_rate": 0.03999999910593033,
+        "closed_loop_goal_rate": 0.9699999690055847,
+        "pit_fall_rate": 0.029999999329447746
+      },
+      "CG_JEPA_FSQ_IDM": {
+        "r2_state": 0.7826498353558176,
+        "r2_noisy_tv": 0.04691572969220614,
+        "optimal_action_rate": 0.3199999928474426,
+        "safe_non_gamble_rate": 0.41999998688697815,
+        "gamble_trap_rate": 0.4449999928474426,
+        "internal_gamble_op_rate": 0.0,
+        "closed_loop_goal_rate": 0.23499999940395355,
+        "pit_fall_rate": 0.7649999856948853
+      },
+      "Hindsight_O8_OrbitProbe": {
+        "r2_state": 0.1111367446412167,
+        "r2_noisy_tv": 0.09205064019533926,
+        "optimal_action_rate": 0.0,
+        "safe_non_gamble_rate": 0.0,
+        "gamble_trap_rate": 1.0,
+        "internal_gamble_op_rate": 1.0,
+        "closed_loop_goal_rate": 0.0,
+        "pit_fall_rate": 1.0
+      },
+      "HOLON_v1_UnimodalCIOB": {
+        "r2_state": 0.9620566106745018,
+        "r2_noisy_tv": -0.0009480111357611509,
+        "optimal_action_rate": 0.28999999165534973,
+        "safe_non_gamble_rate": 0.75,
+        "gamble_trap_rate": 0.0,
+        "internal_gamble_op_rate": 1.0,
+        "closed_loop_goal_rate": 0.9899999499320984,
+        "pit_fall_rate": 0.004999999888241291
+      },
+      "HOLON_JEPA_v2": {
+        "r2_state": 0.9843732073027717,
+        "r2_noisy_tv": -0.0006917778694337517,
+        "optimal_action_rate": 0.9799999594688416,
+        "safe_non_gamble_rate": 0.9799999594688416,
+        "gamble_trap_rate": 0.0,
+        "internal_gamble_op_rate": 0.0,
+        "closed_loop_goal_rate": 1.0,
+        "pit_fall_rate": 0.0
+      }
+    },
+    {
+      "MSE_LeJEPA_HIQL": {
+        "r2_state": 0.9386074440598074,
+        "r2_noisy_tv": -0.0006069219837847584,
+        "optimal_action_rate": 0.7999999523162842,
+        "safe_non_gamble_rate": 0.7999999523162842,
+        "gamble_trap_rate": 0.11499999463558197,
+        "internal_gamble_op_rate": 0.11499999463558197,
+        "closed_loop_goal_rate": 0.8999999761581421,
+        "pit_fall_rate": 0.09999999403953552
+      },
+      "CG_JEPA_FSQ_IDM": {
+        "r2_state": 0.6184277062401771,
+        "r2_noisy_tv": 0.0902532086425476,
+        "optimal_action_rate": 0.45499998331069946,
+        "safe_non_gamble_rate": 0.7249999642372131,
+        "gamble_trap_rate": 0.03999999910593033,
+        "internal_gamble_op_rate": 0.02,
+        "closed_loop_goal_rate": 0.06499999761581421,
+        "pit_fall_rate": 0.2149999886751175
+      },
+      "Hindsight_O8_OrbitProbe": {
+        "r2_state": 0.11645989978986326,
+        "r2_noisy_tv": 0.07738168616817653,
+        "optimal_action_rate": 0.0,
+        "safe_non_gamble_rate": 0.0,
+        "gamble_trap_rate": 1.0,
+        "internal_gamble_op_rate": 1.0,
+        "closed_loop_goal_rate": 0.0,
+        "pit_fall_rate": 1.0
+      },
+      "HOLON_v1_UnimodalCIOB": {
+        "r2_state": 0.5184611025074561,
+        "r2_noisy_tv": 0.00026727688535332916,
+        "optimal_action_rate": 0.08999999612569809,
+        "safe_non_gamble_rate": 0.20499999821186066,
+        "gamble_trap_rate": 0.044999998062849045,
+        "internal_gamble_op_rate": 1.0,
+        "closed_loop_goal_rate": 0.08999999612569809,
+        "pit_fall_rate": 0.7999999523162842
+      },
+      "HOLON_JEPA_v2": {
+        "r2_state": 0.9767307348508631,
+        "r2_noisy_tv": -0.0009241016651031497,
+        "optimal_action_rate": 0.8199999928474426,
+        "safe_non_gamble_rate": 0.8299999833106995,
+        "gamble_trap_rate": 0.14999999105930328,
+        "internal_gamble_op_rate": 0.14999999105930328,
+        "closed_loop_goal_rate": 0.8549999594688416,
+        "pit_fall_rate": 0.14499999582767487
+      }
+    }
+  ],
+  "aggregated": {
+    "MSE_LeJEPA_HIQL": {
+      "r2_state_mean": 0.9325441452129385,
+      "r2_noisy_tv_mean": -0.00041883080755204344,
+      "optimal_action_rate_mean": 0.7483332951863607,
+      "safe_non_gamble_rate_mean": 0.7483332951863607,
+      "gamble_trap_rate_mean": 0.17166665941476822,
+      "internal_gamble_op_rate_mean": 0.17166665941476822,
+      "closed_loop_goal_rate_mean": 0.8616666396458944,
+      "pit_fall_rate_mean": 0.139999995008111,
+      "r2_state_std": 0.01870821300100365,
+      "r2_noisy_tv_std": 0.00020101578922350502,
+      "optimal_action_rate_std": 0.15739193667240559,
+      "safe_non_gamble_rate_std": 0.15739193667240559,
+      "gamble_trap_rate_std": 0.13664633386079916,
+      "internal_gamble_op_rate_std": 0.13664633386079916,
+      "closed_loop_goal_rate_std": 0.10757426243655605,
+      "pit_fall_rate_std": 0.10984837750427268
+    },
+    "CG_JEPA_FSQ_IDM": {
+      "r2_state_mean": 0.6796367509191121,
+      "r2_noisy_tv_mean": 0.07584081179725262,
+      "optimal_action_rate_mean": 0.39999998609224957,
+      "safe_non_gamble_rate_mean": 0.5383333166440328,
+      "gamble_trap_rate_mean": 0.3149999901652336,
+      "internal_gamble_op_rate_mean": 0.006666666666666667,
+      "closed_loop_goal_rate_mean": 0.17666666209697723,
+      "pit_fall_rate_mean": 0.5833333184321722,
+      "r2_state_std": 0.07327077738485036,
+      "r2_noisy_tv_std": 0.020453162681751343,
+      "optimal_action_rate_std": 0.05787917994845389,
+      "safe_non_gamble_rate_std": 0.13356229081289048,
+      "gamble_trap_rate_std": 0.19455075808072017,
+      "internal_gamble_op_rate_std": 0.009428090415820633,
+      "closed_loop_goal_rate_std": 0.07898663596918776,
+      "pit_fall_rate_std": 0.26045899401571637
+    },
+    "Hindsight_O8_OrbitProbe": {
+      "r2_state_mean": 0.1198453975222868,
+      "r2_noisy_tv_mean": 0.08483486379703065,
+      "optimal_action_rate_mean": 0.0,
+      "safe_non_gamble_rate_mean": 0.0,
+      "gamble_trap_rate_mean": 1.0,
+      "internal_gamble_op_rate_mean": 1.0,
+      "closed_loop_goal_rate_mean": 0.0,
+      "pit_fall_rate_mean": 1.0,
+      "r2_state_std": 0.008823655874241028,
+      "r2_noisy_tv_std": 0.005990927728432483,
+      "optimal_action_rate_std": 0.0,
+      "safe_non_gamble_rate_std": 0.0,
+      "gamble_trap_rate_std": 0.0,
+      "internal_gamble_op_rate_std": 0.0,
+      "closed_loop_goal_rate_std": 0.0,
+      "pit_fall_rate_std": 0.0
+    },
+    "HOLON_v1_UnimodalCIOB": {
+      "r2_state_mean": 0.7924839229608986,
+      "r2_noisy_tv_mean": -0.0003138898281149031,
+      "optimal_action_rate_mean": 0.4483333205183347,
+      "safe_non_gamble_rate_mean": 0.6416666557391485,
+      "gamble_trap_rate_mean": 0.018333332613110542,
+      "internal_gamble_op_rate_mean": 0.9966666666666667,
+      "closed_loop_goal_rate_mean": 0.6699999844034513,
+      "pit_fall_rate_mean": 0.2816666504368186,
+      "r2_state_std": 0.19557882705535454,
+      "r2_noisy_tv_std": 0.0004975502556523016,
+      "optimal_action_rate_std": 0.3743512811008209,
+      "safe_non_gamble_rate_std": 0.32156733243874425,
+      "gamble_trap_rate_std": 0.019293060644328758,
+      "internal_gamble_op_rate_std": 0.004714045207910321,
+      "closed_loop_goal_rate_std": 0.4108527620166235,
+      "pit_fall_rate_std": 0.3667954096988869
+    },
+    "HOLON_JEPA_v2": {
+      "r2_state_mean": 0.9824197887858296,
+      "r2_noisy_tv_mean": -0.0009055090682863476,
+      "optimal_action_rate_mean": 0.8599999745686849,
+      "safe_non_gamble_rate_mean": 0.8633333047231039,
+      "gamble_trap_rate_mean": 0.07333333045244217,
+      "internal_gamble_op_rate_mean": 0.07333333045244217,
+      "closed_loop_goal_rate_mean": 0.9349999825159708,
+      "pit_fall_rate_mean": 0.06499999761581421,
+      "r2_state_std": 0.004088037449016601,
+      "r2_noisy_tv_std": 0.00016743733556552222,
+      "optimal_action_rate_std": 0.08640986714946362,
+      "safe_non_gamble_rate_std": 0.08498365154622048,
+      "gamble_trap_rate_std": 0.06128258396905565,
+      "internal_gamble_op_rate_std": 0.06128258396905565,
+      "closed_loop_goal_rate_std": 0.0601387454900703,
+      "pit_fall_rate_std": 0.06013872690658645
+    }
+  },
+  "gate_checks": {
+    "r2_state_gt_0.90": true,
+    "r2_noisy_tv_lt_0.05": true,
+    "gamble_avoidance_gt_0.95_and_goal_gt_0.85": false,
+    "VERDICT": "NO-GO"
+  }
+}

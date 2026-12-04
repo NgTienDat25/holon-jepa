@@ -1,0 +1,54 @@
+[{"stream_name":"stderr","time":6.508378644,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":6.508428638,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":7.331350232,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.331377299,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.331382355,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.331386096,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.889707886,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.889738099,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.889743828,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.889748233,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":14.777134725,"data":"[GPU CHECK] torch=2.11.0+cu130 cuda=True count=2\n"}
+,{"stream_name":"stdout","time":14.779131688,"data":"  GPU 0: Tesla T4\n"}
+,{"stream_name":"stdout","time":14.780177947,"data":"  GPU 1: Tesla T4\n"}
+,{"stream_name":"stdout","time":14.781215107,"data":"[UNPACK] holon_core.py (43,298 bytes)\n"}
+,{"stream_name":"stdout","time":14.783659646,"data":"[UNPACK] exp_k1_v2.py (43,876 bytes)\n"}
+,{"stream_name":"stdout","time":14.783677461,"data":"[RUN] /usr/bin/python3 -u /kaggle/working/exp_k1_v2.py --seeds 42 43 44 --output-dir /kaggle/working\n"}
+,{"stream_name":"stdout","time":17.223269578,"data":"[K1-v2 Pivot-v2] Running on device=cuda | sanity=False | seeds=[42, 43, 44]\n"}
+,{"stream_name":"stdout","time":17.224142004,"data":"\n"}
+,{"stream_name":"stdout","time":17.224911361,"data":"--- [K1-v2 Pivot-v2] Starting Seed 42 ---\n"}
+,{"stream_name":"stdout","time":238.152690314,"data":"  MSE_LeJEPA_HIQL          | R2_state=+0.9072 | R2_TV=-0.0001 | OptRate= 53.5% | GambleTrap= 36.0% | Goal= 71.5%\n"}
+,{"stream_name":"stdout","time":238.156598809,"data":"  CG_JEPA_FSQ_IDM          | R2_state=+0.6378 | R2_TV=+0.0904 | OptRate= 42.5% | GambleTrap= 46.0% | Goal= 23.0%\n"}
+,{"stream_name":"stdout","time":238.156630264,"data":"  Hindsight_O8_OrbitProbe  | R2_state=+0.1319 | R2_TV=+0.0851 | OptRate=  0.0% | GambleTrap=100.0% | Goal=  0.0%\n"}
+,{"stream_name":"stdout","time":238.156636784,"data":"  HOLON_v1_UnimodalCIOB    | R2_state=+0.8969 | R2_TV=-0.0003 | OptRate= 96.5% | GambleTrap=  1.0% | Goal= 93.0%\n"}
+,{"stream_name":"stdout","time":238.157773383,"data":"  HOLON_JEPA_v2            | R2_state=+0.9862 | R2_TV=-0.0011 | OptRate= 78.0% | GambleTrap=  7.0% | Goal= 95.0%\n"}
+,{"stream_name":"stdout","time":238.158612845,"data":"--- [K1-v2 Pivot-v2] Seed 42 completed in 3.68 min ---\n"}
+,{"stream_name":"stdout","time":238.159435479,"data":"\n"}
+,{"stream_name":"stdout","time":238.16329706,"data":"--- [K1-v2 Pivot-v2] Starting Seed 43 ---\n"}
+,{"stream_name":"stdout","time":449.870618362,"data":"  MSE_LeJEPA_HIQL          | R2_state=+0.9518 | R2_TV=-0.0005 | OptRate= 91.0% | GambleTrap=  4.0% | Goal= 97.0%\n"}
+,{"stream_name":"stdout","time":449.870678428,"data":"  CG_JEPA_FSQ_IDM          | R2_state=+0.7826 | R2_TV=+0.0469 | OptRate= 32.0% | GambleTrap= 44.5% | Goal= 23.5%\n"}
+,{"stream_name":"stdout","time":449.870685255,"data":"  Hindsight_O8_OrbitProbe  | R2_state=+0.1111 | R2_TV=+0.0921 | OptRate=  0.0% | GambleTrap=100.0% | Goal=  0.0%\n"}
+,{"stream_name":"stdout","time":449.876526023,"data":"  HOLON_v1_UnimodalCIOB    | R2_state=+0.9621 | R2_TV=-0.0009 | OptRate= 29.0% | GambleTrap=  0.0% | Goal= 99.0%\n"}
+,{"stream_name":"stdout","time":449.87657226,"data":"  HOLON_JEPA_v2            | R2_state=+0.9844 | R2_TV=-0.0007 | OptRate= 98.0% | GambleTrap=  0.0% | Goal=100.0%\n"}
+,{"stream_name":"stdout","time":449.878437189,"data":"--- [K1-v2 Pivot-v2] Seed 43 completed in 3.53 min ---\n"}
+,{"stream_name":"stdout","time":449.879300354,"data":"\n"}
+,{"stream_name":"stdout","time":449.880130169,"data":"--- [K1-v2 Pivot-v2] Starting Seed 44 ---\n"}
+,{"stream_name":"stdout","time":661.436650522,"data":"  MSE_LeJEPA_HIQL          | R2_state=+0.9386 | R2_TV=-0.0006 | OptRate= 80.0% | GambleTrap= 11.5% | Goal= 90.0%\n"}
+,{"stream_name":"stdout","time":661.437761273,"data":"  CG_JEPA_FSQ_IDM          | R2_state=+0.6184 | R2_TV=+0.0903 | OptRate= 45.5% | GambleTrap=  4.0% | Goal=  6.5%\n"}
+,{"stream_name":"stdout","time":661.438540202,"data":"  Hindsight_O8_OrbitProbe  | R2_state=+0.1165 | R2_TV=+0.0774 | OptRate=  0.0% | GambleTrap=100.0% | Goal=  0.0%\n"}
+,{"stream_name":"stdout","time":661.439249824,"data":"  HOLON_v1_UnimodalCIOB    | R2_state=+0.5185 | R2_TV=+0.0003 | OptRate=  9.0% | GambleTrap=  4.5% | Goal=  9.0%\n"}
+,{"stream_name":"stdout","time":661.440076966,"data":"  HOLON_JEPA_v2            | R2_state=+0.9767 | R2_TV=-0.0009 | OptRate= 82.0% | GambleTrap= 15.0% | Goal= 85.5%\n"}
+,{"stream_name":"stdout","time":661.440905374,"data":"--- [K1-v2 Pivot-v2] Seed 44 completed in 3.53 min ---\n"}
+,{"stream_name":"stdout","time":661.441693946,"data":"\n"}
+,{"stream_name":"stdout","time":661.442409798,"data":"[K1-v2 Pivot-v2] Saved /kaggle/working/results_k1_v2.json | VERDICT = NO-GO\n"}
+,{"stream_name":"stdout","time":665.446614294,"data":"\n"}
+,{"stream_name":"stdout","time":665.446653343,"data":"[COMPLETE] Finished cleanly in 10.94 minutes.\n"}
+,{"stream_name":"stderr","time":668.332651933,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":668.332698663,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":668.467860206,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":668.467885206,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":669.200250104,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":669.276743627,"data":"[NbConvertApp] Writing 39477 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":671.740989306,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":672.233105741,"data":"[NbConvertApp] Writing 319043 bytes to __results__.html\n"}
+]

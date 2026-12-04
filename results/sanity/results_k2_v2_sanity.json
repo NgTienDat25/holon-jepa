@@ -1,0 +1,224 @@
+{
+  "experiment": "K2-v2",
+  "device": "cpu",
+  "sanity": true,
+  "seeds": [
+    42
+  ],
+  "elapsed_minutes": 0.07953732013702393,
+  "aggregated": {
+    "Asymmetric_HOLON_v1_0pair": {
+      "r2_mean": -1.2181615791502924,
+      "top1_mean": 0.01,
+      "top5_mean": 0.03,
+      "r2_std": 0.0,
+      "top1_std": 0.0,
+      "top5_std": 0.0
+    },
+    "Asymmetric_HOLON_v2_1pair": {
+      "r2_mean": -1.1613453503722675,
+      "top1_mean": 0.01,
+      "top5_mean": 0.04,
+      "r2_std": 0.0,
+      "top1_std": 0.0,
+      "top5_std": 0.0
+    },
+    "Asymmetric_HOLON_v2_3pair": {
+      "r2_mean": -1.1552107041374056,
+      "top1_mean": 0.01,
+      "top5_mean": 0.04,
+      "r2_std": 0.0,
+      "top1_std": 0.0,
+      "top5_std": 0.0
+    },
+    "Asymmetric_Procrustes_1pair": {
+      "r2_mean": -1.0241413636834769,
+      "top1_mean": 0.0,
+      "top5_mean": 0.13,
+      "r2_std": 0.0,
+      "top1_std": 0.0,
+      "top5_std": 0.0
+    },
+    "Asymmetric_PlatonicRidge_1pair": {
+      "r2_mean": -0.0031713879077506224,
+      "top1_mean": 0.02,
+      "top5_mean": 0.08,
+      "r2_std": 0.0,
+      "top1_std": 0.0,
+      "top5_std": 0.0
+    },
+    "Asymmetric_Procrustes_3pair": {
+      "r2_mean": -0.9503050465847447,
+      "top1_mean": 0.03,
+      "top5_mean": 0.11,
+      "r2_std": 0.0,
+      "top1_std": 0.0,
+      "top5_std": 0.0
+    },
+    "Asymmetric_PlatonicRidge_3pair": {
+      "r2_mean": 0.0033391114563734448,
+      "top1_mean": 0.05,
+      "top5_mean": 0.16,
+      "r2_std": 0.0,
+      "top1_std": 0.0,
+      "top5_std": 0.0
+    },
+    "Asymmetric_Procrustes_10pair": {
+      "r2_mean": -0.8191134214738973,
+      "top1_mean": 0.07,
+      "top5_mean": 0.26,
+      "r2_std": 0.0,
+      "top1_std": 0.0,
+      "top5_std": 0.0
+    },
+    "Asymmetric_PlatonicRidge_10pair": {
+      "r2_mean": -0.04287157762640792,
+      "top1_mean": 0.2,
+      "top5_mean": 0.41,
+      "r2_std": 0.0,
+      "top1_std": 0.0,
+      "top5_std": 0.0
+    },
+    "Asymmetric_Procrustes_64pair": {
+      "r2_mean": 0.08256096972855331,
+      "top1_mean": 0.99,
+      "top5_mean": 1.0,
+      "r2_std": 0.0,
+      "top1_std": 0.0,
+      "top5_std": 0.0
+    },
+    "Asymmetric_PlatonicRidge_64pair": {
+      "r2_mean": 0.4199134448111914,
+      "top1_mean": 0.99,
+      "top5_mean": 1.0,
+      "r2_std": 0.0,
+      "top1_std": 0.0,
+      "top5_std": 0.0
+    },
+    "Asymmetric_Procrustes_256pair": {
+      "r2_mean": 0.31138702623487013,
+      "top1_mean": 1.0,
+      "top5_mean": 1.0,
+      "r2_std": 0.0,
+      "top1_std": 0.0,
+      "top5_std": 0.0
+    },
+    "Asymmetric_PlatonicRidge_256pair": {
+      "r2_mean": 0.899094069060397,
+      "top1_mean": 1.0,
+      "top5_mean": 1.0,
+      "r2_std": 0.0,
+      "top1_std": 0.0,
+      "top5_std": 0.0
+    },
+    "Symmetric_S3_HOLON_v1_0pair": {
+      "r2_mean": -1.0269199194149605,
+      "top1_mean": 0.01,
+      "top5_mean": 0.08,
+      "r2_std": 0.0,
+      "top1_std": 0.0,
+      "top5_std": 0.0
+    },
+    "Symmetric_S3_HOLON_v2_1pair": {
+      "r2_mean": -1.0868527501678282,
+      "top1_mean": 0.0,
+      "top5_mean": 0.03,
+      "r2_std": 0.0,
+      "top1_std": 0.0,
+      "top5_std": 0.0
+    },
+    "Symmetric_S3_HOLON_v2_3pair": {
+      "r2_mean": -1.1045674500345526,
+      "top1_mean": 0.0,
+      "top5_mean": 0.07,
+      "r2_std": 0.0,
+      "top1_std": 0.0,
+      "top5_std": 0.0
+    },
+    "Symmetric_S3_Procrustes_1pair": {
+      "r2_mean": -1.0114654680451478,
+      "top1_mean": 0.02,
+      "top5_mean": 0.09,
+      "r2_std": 0.0,
+      "top1_std": 0.0,
+      "top5_std": 0.0
+    },
+    "Symmetric_S3_PlatonicRidge_1pair": {
+      "r2_mean": 0.019868535723202463,
+      "top1_mean": 0.02,
+      "top5_mean": 0.1,
+      "r2_std": 0.0,
+      "top1_std": 0.0,
+      "top5_std": 0.0
+    },
+    "Symmetric_S3_Procrustes_3pair": {
+      "r2_mean": -0.8968741193733292,
+      "top1_mean": 0.05,
+      "top5_mean": 0.13,
+      "r2_std": 0.0,
+      "top1_std": 0.0,
+      "top5_std": 0.0
+    },
+    "Symmetric_S3_PlatonicRidge_3pair": {
+      "r2_mean": -0.002250619273526322,
+      "top1_mean": 0.08,
+      "top5_mean": 0.23,
+      "r2_std": 0.0,
+      "top1_std": 0.0,
+      "top5_std": 0.0
+    },
+    "Symmetric_S3_Procrustes_10pair": {
+      "r2_mean": -0.6858298508044773,
+      "top1_mean": 0.13,
+      "top5_mean": 0.37,
+      "r2_std": 0.0,
+      "top1_std": 0.0,
+      "top5_std": 0.0
+    },
+    "Symmetric_S3_PlatonicRidge_10pair": {
+      "r2_mean": 0.08229348613010623,
+      "top1_mean": 0.24,
+      "top5_mean": 0.48,
+      "r2_std": 0.0,
+      "top1_std": 0.0,
+      "top5_std": 0.0
+    },
+    "Symmetric_S3_Procrustes_64pair": {
+      "r2_mean": 0.19229581842865062,
+      "top1_mean": 0.97,
+      "top5_mean": 1.0,
+      "r2_std": 0.0,
+      "top1_std": 0.0,
+      "top5_std": 0.0
+    },
+    "Symmetric_S3_PlatonicRidge_64pair": {
+      "r2_mean": 0.6095927358669602,
+      "top1_mean": 0.98,
+      "top5_mean": 1.0,
+      "r2_std": 0.0,
+      "top1_std": 0.0,
+      "top5_std": 0.0
+    },
+    "Symmetric_S3_Procrustes_256pair": {
+      "r2_mean": 0.37780171941467644,
+      "top1_mean": 1.0,
+      "top5_mean": 1.0,
+      "r2_std": 0.0,
+      "top1_std": 0.0,
+      "top5_std": 0.0
+    },
+    "Symmetric_S3_PlatonicRidge_256pair": {
+      "r2_mean": 0.9270199757459655,
+      "top1_mean": 1.0,
+      "top5_mean": 1.0,
+      "r2_std": 0.0,
+      "top1_std": 0.0,
+      "top5_std": 0.0
+    }
+  },
+  "gate_checks": {
+    "asymmetric_1pair_top1_gt_0.85": false,
+    "symmetric_S3_3pair_top1_gt_0.85": false,
+    "VERDICT": "NO-GO"
+  }
+}

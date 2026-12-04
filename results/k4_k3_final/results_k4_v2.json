@@ -1,0 +1,51 @@
+{
+  "experiment": "K4-v2",
+  "device": "cuda",
+  "sanity": false,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "elapsed_minutes": 6.761705140272777,
+  "aggregated": {
+    "LeWM_CEM_5step": {
+      "curvature_precision_mean": 0.0,
+      "success_H50_mean": 0.0,
+      "avg_nodes_expanded_mean": 16000.0,
+      "curvature_precision_std": 0.0,
+      "success_H50_std": 0.0,
+      "avg_nodes_expanded_std": 0.0
+    },
+    "Slow_SVReg_ForwardBeam": {
+      "curvature_precision_mean": 0.0,
+      "success_H50_mean": 0.0,
+      "avg_nodes_expanded_mean": 43500.0,
+      "curvature_precision_std": 0.0,
+      "success_H50_std": 0.0,
+      "avg_nodes_expanded_std": 0.0
+    },
+    "HOLON_v1_NaiveAdjoint": {
+      "curvature_precision_mean": 0.9964539007092199,
+      "success_H50_mean": 0.0,
+      "avg_nodes_expanded_mean": 55750.0,
+      "curvature_precision_std": 0.005014941710542871,
+      "success_H50_std": 0.0,
+      "avg_nodes_expanded_std": 0.0
+    },
+    "HOLON_JEPA_v2_STRIPS": {
+      "curvature_precision_mean": 0.9964539007092199,
+      "success_H50_mean": 0.4916666666666667,
+      "avg_nodes_expanded_mean": 470.59999999999997,
+      "curvature_precision_std": 0.005014941710542871,
+      "success_H50_std": 0.37767563978748864,
+      "avg_nodes_expanded_std": 115.18993011544022
+    }
+  },
+  "gate_checks": {
+    "curvature_precision_gt_0.90": true,
+    "success_H50_gt_2x_forward": false,
+    "node_reduction_gt_10x": true,
+    "VERDICT": "NO-GO"
+  }
+}

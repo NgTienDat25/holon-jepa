@@ -1,0 +1,48 @@
+[{"stream_name":"stderr","time":6.362369495,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":6.362410311,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":7.188354693,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.188383587,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.188388389,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.188392331,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.7713881350000005,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.77142164,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.771425444,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.771428048,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":14.671888161,"data":"[GPU CHECK] torch=2.11.0+cu130 cuda=True count=2\n"}
+,{"stream_name":"stdout","time":14.674554473,"data":"  GPU 0: Tesla T4\n"}
+,{"stream_name":"stdout","time":14.67513853,"data":"  GPU 1: Tesla T4\n"}
+,{"stream_name":"stdout","time":14.676375438,"data":"[UNPACK] holon_core.py (43,708 bytes)\n"}
+,{"stream_name":"stdout","time":14.677547969999999,"data":"[UNPACK] exp_k3_v2.py (27,975 bytes)\n"}
+,{"stream_name":"stdout","time":14.679356617,"data":"[RUN] /usr/bin/python3 -u /kaggle/working/exp_k3_v2.py --seeds 42 43 44 --output-dir /kaggle/working\n"}
+,{"stream_name":"stdout","time":17.180509757,"data":"[K3-v2 Pivot-v1] Running on device=cuda (gpus=2) | sanity=False | seeds=[42, 43, 44]\n"}
+,{"stream_name":"stdout","time":1497.779841512,"data":"\n"}
+,{"stream_name":"stdout","time":1497.780827113,"data":"--- [K3-v2 Pivot-v1] Seed 42 completed ---\n"}
+,{"stream_name":"stdout","time":1497.781804265,"data":"  CausalTransformer_GPT2   | T64=  1.7% | T256=  1.7% | T512=  1.7% | KV_Recall=  7.1% (KV= 100%)\n"}
+,{"stream_name":"stdout","time":1497.782929174,"data":"  SelectiveSSM_Mamba       | T64=  1.5% | T256=  1.6% | T512=  1.7% | KV_Recall=  1.6% (KV=   0%)\n"}
+,{"stream_name":"stdout","time":1497.783885546,"data":"  LieSSM_1Layer            | T64=  2.0% | T256=  1.6% | T512=  1.5% | KV_Recall=  1.6% (KV=   0%)\n"}
+,{"stream_name":"stdout","time":1497.784858493,"data":"  HOLON_JEPA_v2            | T64= 88.5% | T256= 17.8% | T512=  4.0% | KV_Recall=100.0% (KV=  25%)\n"}
+,{"stream_name":"stdout","time":1497.785783225,"data":"\n"}
+,{"stream_name":"stdout","time":1497.786780828,"data":"--- [K3-v2 Pivot-v1] Seed 43 completed ---\n"}
+,{"stream_name":"stdout","time":1497.787792714,"data":"  CausalTransformer_GPT2   | T64=  1.6% | T256=  1.6% | T512=  1.7% | KV_Recall=  7.5% (KV= 100%)\n"}
+,{"stream_name":"stdout","time":1497.788779237,"data":"  SelectiveSSM_Mamba       | T64=  1.7% | T256=  1.7% | T512=  1.6% | KV_Recall=  1.8% (KV=   0%)\n"}
+,{"stream_name":"stdout","time":1497.789761288,"data":"  LieSSM_1Layer            | T64=  1.8% | T256=  1.8% | T512=  1.8% | KV_Recall=  1.7% (KV=   0%)\n"}
+,{"stream_name":"stdout","time":1497.790741971,"data":"  HOLON_JEPA_v2            | T64= 99.9% | T256= 95.1% | T512= 61.2% | KV_Recall=100.0% (KV=  25%)\n"}
+,{"stream_name":"stdout","time":2957.364770423,"data":"\n"}
+,{"stream_name":"stdout","time":2957.365550715,"data":"--- [K3-v2 Pivot-v1] Seed 44 completed ---\n"}
+,{"stream_name":"stdout","time":2957.366287797,"data":"  CausalTransformer_GPT2   | T64=  1.7% | T256=  1.7% | T512=  1.7% | KV_Recall=  8.0% (KV= 100%)\n"}
+,{"stream_name":"stdout","time":2957.367044499,"data":"  SelectiveSSM_Mamba       | T64=  1.5% | T256=  1.7% | T512=  1.6% | KV_Recall=  1.6% (KV=   0%)\n"}
+,{"stream_name":"stdout","time":2957.368591578,"data":"  LieSSM_1Layer            | T64=  1.7% | T256=  1.4% | T512=  1.7% | KV_Recall=  1.6% (KV=   0%)\n"}
+,{"stream_name":"stdout","time":2957.369284988,"data":"  HOLON_JEPA_v2            | T64=100.0% | T256= 96.4% | T512= 62.8% | KV_Recall=100.0% (KV=  25%)\n"}
+,{"stream_name":"stdout","time":2957.369967395,"data":"\n"}
+,{"stream_name":"stdout","time":2957.370715173,"data":"[K3-v2] Saved /kaggle/working/results_k3_v2.json | VERDICT = NO-GO\n"}
+,{"stream_name":"stdout","time":2957.743521429,"data":"\n"}
+,{"stream_name":"stdout","time":2957.743549702,"data":"[COMPLETE] Finished cleanly in 49.15 minutes.\n"}
+,{"stream_name":"stderr","time":2960.693417764,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2960.693450678,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2960.848194752,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2960.848218726,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2961.616511052,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":2961.690316802,"data":"[NbConvertApp] Writing 33932 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":2964.222124167,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2964.712116173,"data":"[NbConvertApp] Writing 313559 bytes to __results__.html\n"}
+]

@@ -1,0 +1,47 @@
+[{"stream_name":"stderr","time":11.038781236,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":11.038813229,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":12.482860451,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.482920871,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.482927395,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.482931976,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":13.210004218,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":13.21004692,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":13.210052775,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":13.210057412,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":27.409785901,"data":"[GPU CHECK] torch=2.11.0+cu130 cuda=True count=2\n"}
+,{"stream_name":"stdout","time":27.426656036,"data":"  GPU 0: Tesla T4\n"}
+,{"stream_name":"stdout","time":27.426784407,"data":"  GPU 1: Tesla T4\n"}
+,{"stream_name":"stdout","time":27.428205879,"data":"[UNPACK] holon_core.py (44,589 bytes)\n"}
+,{"stream_name":"stdout","time":27.429278028,"data":"[UNPACK] exp_k4_v2.py (30,704 bytes)\n"}
+,{"stream_name":"stdout","time":27.430891958,"data":"[RUN] /usr/bin/python3 -u /kaggle/working/exp_k4_v2.py --seeds 42 43 44 --output-dir /kaggle/working\n"}
+,{"stream_name":"stdout","time":30.59169285,"data":"\n"}
+,{"stream_name":"stdout","time":30.59256619,"data":"--- [K4-v2] Running Seed 42 on cuda ---\n"}
+,{"stream_name":"stdout","time":181.700970023,"data":"  LeWM_CEM_5step             | CurvPrec=  0.0% | Succ_H50=  0.0% | Nodes=16000.0\n"}
+,{"stream_name":"stdout","time":181.701508147,"data":"  Slow_SVReg_ForwardBeam     | CurvPrec=  0.0% | Succ_H50=  0.0% | Nodes=43500.0\n"}
+,{"stream_name":"stdout","time":181.702553737,"data":"  HOLON_v1_NaiveAdjoint      | CurvPrec= 98.9% | Succ_H50=  0.0% | Nodes=55750.0\n"}
+,{"stream_name":"stdout","time":181.703636558,"data":"  HOLON_JEPA_v2_STRIPS       | CurvPrec= 98.9% | Succ_H50= 52.5% | Nodes=  480.6\n"}
+,{"stream_name":"stdout","time":181.704629383,"data":"\n"}
+,{"stream_name":"stdout","time":181.705666504,"data":"--- [K4-v2] Running Seed 43 on cuda ---\n"}
+,{"stream_name":"stdout","time":318.711018748,"data":"  LeWM_CEM_5step             | CurvPrec=  0.0% | Succ_H50=  0.0% | Nodes=16000.0\n"}
+,{"stream_name":"stdout","time":318.711296288,"data":"  Slow_SVReg_ForwardBeam     | CurvPrec=  0.0% | Succ_H50=  0.0% | Nodes=43500.0\n"}
+,{"stream_name":"stdout","time":318.712340863,"data":"  HOLON_v1_NaiveAdjoint      | CurvPrec=100.0% | Succ_H50=  0.0% | Nodes=55750.0\n"}
+,{"stream_name":"stdout","time":318.713289598,"data":"  HOLON_JEPA_v2_STRIPS       | CurvPrec=100.0% | Succ_H50=  2.5% | Nodes=  596.7\n"}
+,{"stream_name":"stdout","time":318.714333162,"data":"\n"}
+,{"stream_name":"stdout","time":318.715290254,"data":"--- [K4-v2] Running Seed 44 on cuda ---\n"}
+,{"stream_name":"stdout","time":452.641472478,"data":"  LeWM_CEM_5step             | CurvPrec=  0.0% | Succ_H50=  0.0% | Nodes=16000.0\n"}
+,{"stream_name":"stdout","time":452.642668821,"data":"  Slow_SVReg_ForwardBeam     | CurvPrec=  0.0% | Succ_H50=  0.0% | Nodes=43500.0\n"}
+,{"stream_name":"stdout","time":452.643770611,"data":"  HOLON_v1_NaiveAdjoint      | CurvPrec=100.0% | Succ_H50=  0.0% | Nodes=55750.0\n"}
+,{"stream_name":"stdout","time":452.644969618,"data":"  HOLON_JEPA_v2_STRIPS       | CurvPrec=100.0% | Succ_H50= 97.5% | Nodes=  309.0\n"}
+,{"stream_name":"stdout","time":452.645969703,"data":"\n"}
+,{"stream_name":"stdout","time":452.647094237,"data":"[K4-v2] Saved /kaggle/working/results_k4_v2.json | VERDICT = NO-GO\n"}
+,{"stream_name":"stdout","time":463.129630736,"data":"\n"}
+,{"stream_name":"stdout","time":463.129680146,"data":"[COMPLETE] Finished cleanly in 7.48 minutes.\n"}
+,{"stream_name":"stderr","time":466.502032988,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":466.502059271,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":466.717948392,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":466.717976899,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":467.599474682,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":467.677857732,"data":"[NbConvertApp] Writing 34745 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":470.347654859,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":470.915742671,"data":"[NbConvertApp] Writing 314374 bytes to __results__.html\n"}
+]

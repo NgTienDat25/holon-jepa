@@ -1,0 +1,21 @@
+{
+  "id": "nguyentiendat25505/holon-jepa-v2-k3-wreath-kv-recall",
+  "title": "HOLON JEPA v2 K3 Wreath KV Recall",
+  "code_file": "holon-jepa-v2-k3-wreath-kv-recall.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [
+    "gpu"
+  ],
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:fc720c15545eb096a510e1f085b17fc118387a007599424d953a4f327b71cacf",
+  "machine_shape": "NvidiaTeslaT4",
+  "id_no": 149142861
+}

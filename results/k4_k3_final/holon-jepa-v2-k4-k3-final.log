@@ -1,0 +1,78 @@
+[{"stream_name":"stderr","time":5.809193318,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":5.809252333,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":6.58120931,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.5812394659999995,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.581243246,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.581245807,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.134598061,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.134627905,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.134633247,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.134637047,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":13.268904287,"data":"[GPU CHECK] torch=2.11.0+cu130 cuda=True count=2\n"}
+,{"stream_name":"stdout","time":13.270670925,"data":"  GPU 0: Tesla T4\n"}
+,{"stream_name":"stdout","time":13.271621025,"data":"  GPU 1: Tesla T4\n"}
+,{"stream_name":"stdout","time":13.273812831,"data":"[UNPACK] holon_core.py (44,589 bytes)\n"}
+,{"stream_name":"stdout","time":13.27382962,"data":"[UNPACK] exp_k4_v2.py (30,416 bytes)\n"}
+,{"stream_name":"stdout","time":13.275094661,"data":"[UNPACK] exp_k3_v2.py (32,787 bytes)\n"}
+,{"stream_name":"stdout","time":13.276248158,"data":"[UNPACK] run_k4_k3_final.py (1,586 bytes)\n"}
+,{"stream_name":"stdout","time":13.277388449,"data":"[RUN] /usr/bin/python3 -u /kaggle/working/run_k4_k3_final.py --seeds 42 43 44 --output-dir /kaggle/working\n"}
+,{"stream_name":"stdout","time":13.371157858,"data":"\n"}
+,{"stream_name":"stdout","time":13.371887777,"data":"==================== [FINAL SUITE] STARTING K4-v2 (v2 non-static STRIPS) ====================\n"}
+,{"stream_name":"stdout","time":15.685411264,"data":"\n"}
+,{"stream_name":"stdout","time":15.686296927,"data":"--- [K4-v2] Running Seed 42 on cuda ---\n"}
+,{"stream_name":"stdout","time":153.746914641,"data":"  LeWM_CEM_5step             | CurvPrec=  0.0% | Succ_H50=  0.0% | Nodes=16000.0\n"}
+,{"stream_name":"stdout","time":153.747744722,"data":"  Slow_SVReg_ForwardBeam     | CurvPrec=  0.0% | Succ_H50=  0.0% | Nodes=43500.0\n"}
+,{"stream_name":"stdout","time":153.748478189,"data":"  HOLON_v1_NaiveAdjoint      | CurvPrec= 98.9% | Succ_H50=  0.0% | Nodes=55750.0\n"}
+,{"stream_name":"stdout","time":153.749143502,"data":"  HOLON_JEPA_v2_STRIPS       | CurvPrec= 98.9% | Succ_H50= 95.0% | Nodes=  316.8\n"}
+,{"stream_name":"stdout","time":153.749870696,"data":"\n"}
+,{"stream_name":"stdout","time":153.750648534,"data":"--- [K4-v2] Running Seed 43 on cuda ---\n"}
+,{"stream_name":"stdout","time":287.106439411,"data":"  LeWM_CEM_5step             | CurvPrec=  0.0% | Succ_H50=  0.0% | Nodes=16000.0\n"}
+,{"stream_name":"stdout","time":287.107519421,"data":"  Slow_SVReg_ForwardBeam     | CurvPrec=  0.0% | Succ_H50=  0.0% | Nodes=43500.0\n"}
+,{"stream_name":"stdout","time":287.108515137,"data":"  HOLON_v1_NaiveAdjoint      | CurvPrec=100.0% | Succ_H50=  0.0% | Nodes=55750.0\n"}
+,{"stream_name":"stdout","time":287.109502423,"data":"  HOLON_JEPA_v2_STRIPS       | CurvPrec=100.0% | Succ_H50=  2.5% | Nodes=  594.0\n"}
+,{"stream_name":"stdout","time":287.110468599,"data":"\n"}
+,{"stream_name":"stdout","time":287.111459547,"data":"--- [K4-v2] Running Seed 44 on cuda ---\n"}
+,{"stream_name":"stdout","time":421.390428701,"data":"  LeWM_CEM_5step             | CurvPrec=  0.0% | Succ_H50=  0.0% | Nodes=16000.0\n"}
+,{"stream_name":"stdout","time":421.391574199,"data":"  Slow_SVReg_ForwardBeam     | CurvPrec=  0.0% | Succ_H50=  0.0% | Nodes=43500.0\n"}
+,{"stream_name":"stdout","time":421.392588516,"data":"  HOLON_v1_NaiveAdjoint      | CurvPrec=100.0% | Succ_H50=  0.0% | Nodes=55750.0\n"}
+,{"stream_name":"stdout","time":421.393499134,"data":"  HOLON_JEPA_v2_STRIPS       | CurvPrec=100.0% | Succ_H50= 50.0% | Nodes=  501.0\n"}
+,{"stream_name":"stdout","time":421.394455582,"data":"\n"}
+,{"stream_name":"stdout","time":421.395456062,"data":"[K4-v2] Saved /kaggle/working/results_k4_v2.json | VERDICT = NO-GO\n"}
+,{"stream_name":"stdout","time":425.390593516,"data":"==================== [FINAL SUITE] K4-v2 (v2 non-static STRIPS) DONE (rc=0, 6.87 min) ====================\n"}
+,{"stream_name":"stdout","time":425.391868807,"data":"\n"}
+,{"stream_name":"stdout","time":425.392822649,"data":"==================== [FINAL SUITE] STARTING K3-v2 (v6 algebraic closure) ====================\n"}
+,{"stream_name":"stdout","time":427.339273261,"data":"[K3-v2 Pivot-v1] Running on device=cuda (gpus=2) | sanity=False | seeds=[42, 43, 44]\n"}
+,{"stream_name":"stdout","time":1779.371514029,"data":"\n"}
+,{"stream_name":"stdout","time":1779.372245542,"data":"--- [K3-v2 Pivot-v1] Seed 42 completed ---\n"}
+,{"stream_name":"stdout","time":1779.372939536,"data":"  CausalTransformer_GPT2   | T64=  1.6% | T256=  1.6% | T512=  1.7% | KV_Recall=  7.9% (KV= 100%)\n"}
+,{"stream_name":"stdout","time":1779.373695088,"data":"  SelectiveSSM_Mamba       | T64=  1.5% | T256=  1.7% | T512=  1.6% | KV_Recall=  2.0% (KV=   0%)\n"}
+,{"stream_name":"stdout","time":1779.374477826,"data":"  LieSSM_1Layer            | T64=  2.0% | T256=  1.6% | T512=  1.5% | KV_Recall=  1.6% (KV=   0%)\n"}
+,{"stream_name":"stdout","time":1779.375169544,"data":"  HOLON_JEPA_v2            | T64=100.0% | T256= 99.6% | T512= 98.9% | KV_Recall=100.0% (KV=  25%)\n"}
+,{"stream_name":"stdout","time":1779.375885049,"data":"\n"}
+,{"stream_name":"stdout","time":1779.376667379,"data":"--- [K3-v2 Pivot-v1] Seed 43 completed ---\n"}
+,{"stream_name":"stdout","time":1779.37744756,"data":"  CausalTransformer_GPT2   | T64=  1.7% | T256=  1.6% | T512=  1.7% | KV_Recall=  8.0% (KV= 100%)\n"}
+,{"stream_name":"stdout","time":1779.378173271,"data":"  SelectiveSSM_Mamba       | T64=  1.6% | T256=  1.6% | T512=  1.7% | KV_Recall=  1.5% (KV=   0%)\n"}
+,{"stream_name":"stdout","time":1779.378923468,"data":"  LieSSM_1Layer            | T64=  2.1% | T256=  1.7% | T512=  1.7% | KV_Recall=  1.7% (KV=   0%)\n"}
+,{"stream_name":"stdout","time":1779.379677788,"data":"  HOLON_JEPA_v2            | T64=100.0% | T256=100.0% | T512=100.0% | KV_Recall=100.0% (KV=  25%)\n"}
+,{"stream_name":"stdout","time":3060.309286847,"data":"\n"}
+,{"stream_name":"stdout","time":3060.310184327,"data":"--- [K3-v2 Pivot-v1] Seed 44 completed ---\n"}
+,{"stream_name":"stdout","time":3060.311026236,"data":"  CausalTransformer_GPT2   | T64=  1.7% | T256=  1.7% | T512=  1.6% | KV_Recall=  7.8% (KV= 100%)\n"}
+,{"stream_name":"stdout","time":3060.311819866,"data":"  SelectiveSSM_Mamba       | T64=  1.7% | T256=  1.7% | T512=  1.7% | KV_Recall=  1.7% (KV=   0%)\n"}
+,{"stream_name":"stdout","time":3060.312669697,"data":"  LieSSM_1Layer            | T64=  2.0% | T256=  1.8% | T512=  1.6% | KV_Recall=  1.6% (KV=   0%)\n"}
+,{"stream_name":"stdout","time":3060.313518173,"data":"  HOLON_JEPA_v2            | T64=100.0% | T256=100.0% | T512=100.0% | KV_Recall=100.0% (KV=  25%)\n"}
+,{"stream_name":"stdout","time":3060.314291676,"data":"\n"}
+,{"stream_name":"stdout","time":3060.315021682,"data":"[K3-v2] Saved /kaggle/working/results_k3_v2.json | VERDICT = GO\n"}
+,{"stream_name":"stdout","time":3060.720647676,"data":"==================== [FINAL SUITE] K3-v2 (v6 algebraic closure) DONE (rc=0, 43.92 min) ====================\n"}
+,{"stream_name":"stdout","time":3060.721535124,"data":"\n"}
+,{"stream_name":"stdout","time":3060.722254423,"data":"[FINAL SUITE FINISHED] total=50.79 min | failed=[]\n"}
+,{"stream_name":"stdout","time":3060.739114286,"data":"\n"}
+,{"stream_name":"stdout","time":3060.739131219,"data":"[COMPLETE] Finished cleanly in 50.88 minutes.\n"}
+,{"stream_name":"stderr","time":3063.806160859,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":3063.806226187,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":3063.949076843,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":3063.94910472,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":3064.685069251,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":3064.762800057,"data":"[NbConvertApp] Writing 50986 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":3067.28300148,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":3067.768456791,"data":"[NbConvertApp] Writing 330429 bytes to __results__.html\n"}
+]

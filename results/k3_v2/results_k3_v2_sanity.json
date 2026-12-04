@@ -1,0 +1,122 @@
+{
+  "experiment": "K3-v2",
+  "pivot_version": "v6_algebraic_closure_polish",
+  "device": "cpu",
+  "sanity": true,
+  "seeds": [
+    42
+  ],
+  "parallel_scan_depth_T512": 18,
+  "elapsed_minutes": 0.12489940325419108,
+  "per_seed": [
+    {
+      "CausalTransformer_GPT2": {
+        "num_params": 265580.0,
+        "wreath_acc_T64": 0.02734375,
+        "wreath_acc_T128": 0.0205078125,
+        "wreath_acc_T256": 0.0205078125,
+        "wreath_acc_T512": 0.0205078125,
+        "kv_recall_acc": 0.0078125,
+        "kv_cache_ratio": 1.0
+      },
+      "SelectiveSSM_Mamba": {
+        "num_params": 126828.0,
+        "wreath_acc_T64": 0.017578125,
+        "wreath_acc_T128": 0.015625,
+        "wreath_acc_T256": 0.015625,
+        "wreath_acc_T512": 0.015625,
+        "kv_recall_acc": 0.0,
+        "kv_cache_ratio": 0.0
+      },
+      "LieSSM_1Layer": {
+        "num_params": 79036.0,
+        "wreath_acc_T64": 0.013671875,
+        "wreath_acc_T128": 0.0126953125,
+        "wreath_acc_T256": 0.0126953125,
+        "wreath_acc_T512": 0.0126953125,
+        "kv_recall_acc": 0.046875,
+        "kv_cache_ratio": 0.0
+      },
+      "HOLON_JEPA_v2": {
+        "num_params": 227741.0,
+        "wreath_acc_T64": 0.017578125,
+        "wreath_acc_T128": 0.0185546875,
+        "wreath_acc_T256": 0.0185546875,
+        "wreath_acc_T512": 0.0185546875,
+        "kv_recall_acc": 0.0078125,
+        "kv_cache_ratio": 0.25
+      }
+    }
+  ],
+  "aggregated": {
+    "CausalTransformer_GPT2": {
+      "num_params_mean": 265580.0,
+      "num_params_std": 0.0,
+      "wreath_acc_T64_mean": 0.02734375,
+      "wreath_acc_T64_std": 0.0,
+      "wreath_acc_T128_mean": 0.0205078125,
+      "wreath_acc_T128_std": 0.0,
+      "wreath_acc_T256_mean": 0.0205078125,
+      "wreath_acc_T256_std": 0.0,
+      "wreath_acc_T512_mean": 0.0205078125,
+      "wreath_acc_T512_std": 0.0,
+      "kv_recall_acc_mean": 0.0078125,
+      "kv_recall_acc_std": 0.0,
+      "kv_cache_ratio_mean": 1.0,
+      "kv_cache_ratio_std": 0.0
+    },
+    "SelectiveSSM_Mamba": {
+      "num_params_mean": 126828.0,
+      "num_params_std": 0.0,
+      "wreath_acc_T64_mean": 0.017578125,
+      "wreath_acc_T64_std": 0.0,
+      "wreath_acc_T128_mean": 0.015625,
+      "wreath_acc_T128_std": 0.0,
+      "wreath_acc_T256_mean": 0.015625,
+      "wreath_acc_T256_std": 0.0,
+      "wreath_acc_T512_mean": 0.015625,
+      "wreath_acc_T512_std": 0.0,
+      "kv_recall_acc_mean": 0.0,
+      "kv_recall_acc_std": 0.0,
+      "kv_cache_ratio_mean": 0.0,
+      "kv_cache_ratio_std": 0.0
+    },
+    "LieSSM_1Layer": {
+      "num_params_mean": 79036.0,
+      "num_params_std": 0.0,
+      "wreath_acc_T64_mean": 0.013671875,
+      "wreath_acc_T64_std": 0.0,
+      "wreath_acc_T128_mean": 0.0126953125,
+      "wreath_acc_T128_std": 0.0,
+      "wreath_acc_T256_mean": 0.0126953125,
+      "wreath_acc_T256_std": 0.0,
+      "wreath_acc_T512_mean": 0.0126953125,
+      "wreath_acc_T512_std": 0.0,
+      "kv_recall_acc_mean": 0.046875,
+      "kv_recall_acc_std": 0.0,
+      "kv_cache_ratio_mean": 0.0,
+      "kv_cache_ratio_std": 0.0
+    },
+    "HOLON_JEPA_v2": {
+      "num_params_mean": 227741.0,
+      "num_params_std": 0.0,
+      "wreath_acc_T64_mean": 0.017578125,
+      "wreath_acc_T64_std": 0.0,
+      "wreath_acc_T128_mean": 0.0185546875,
+      "wreath_acc_T128_std": 0.0,
+      "wreath_acc_T256_mean": 0.0185546875,
+      "wreath_acc_T256_std": 0.0,
+      "wreath_acc_T512_mean": 0.0185546875,
+      "wreath_acc_T512_std": 0.0,
+      "kv_recall_acc_mean": 0.0078125,
+      "kv_recall_acc_std": 0.0,
+      "kv_cache_ratio_mean": 0.25,
+      "kv_cache_ratio_std": 0.0
+    }
+  },
+  "gate_checks": {
+    "wreath_A5_wr_U2_T512_gt_0.98": false,
+    "associative_kv_recall_gt_0.95": false,
+    "VERDICT": "NO-GO"
+  }
+}
